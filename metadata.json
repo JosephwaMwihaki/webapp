@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Elite CV Architect",
+  "description": "A professional executive resume strategist that transforms raw career data into high-impact, ATS-optimized CVs using AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
